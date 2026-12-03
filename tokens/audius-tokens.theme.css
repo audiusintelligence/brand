@@ -1,0 +1,35 @@
+/* AUTO-GENERATED aus audius.tokens.json — nicht von Hand editieren.
+   Regenerieren: python3 gen_tokens.py audius.tokens.json */
+@theme {
+  --font-heading: "Montserrat", system-ui, sans-serif;
+  --font-sans: "Nunito Sans", system-ui, sans-serif;
+  --color-audius-navy: #163F62;
+  --color-audius-navy-dark: #11314C;
+  --color-audius-navy-light: #4B7F98;
+  --color-audius-steel: #5F95AE;
+  --color-audius-sky: #7CC4E7;
+  --color-audius-amber: #F59C00;
+  --color-audius-crimson: #A02033;
+  --color-audius-ice: #E5F2F9;
+  --color-audius-soft-sky: #E8F3FA;
+  --color-audius-soft-amber: #FDEBCF;
+  --color-apple-blue: #0071E3;
+  --color-audius-light: #ECEFF1;
+  --color-audius-text: #263238;
+  --color-audius-text-secondary: #546E7A;
+  --color-audius-text-muted: #90A4AE;
+  --color-apple-gray-50: #FAFAFA;
+  --color-apple-gray-100: #F5F5F7;
+  --color-apple-gray-200: #E8E8ED;
+  --color-apple-gray-300: #D2D2D7;
+  --color-apple-gray-400: #B0B0B5;
+  --color-apple-gray-500: #86868B;
+  --color-apple-gray-600: #6E6E73;
+  --color-apple-gray-700: #535358;
+  --color-apple-gray-800: #333336;
+  --color-apple-gray-900: #1D1D1F;
+  --color-success: #34C759;
+  --color-warning: #FF9500;
+  --color-error: #FF3B30;
+  --radius-pill: 30px;
+}

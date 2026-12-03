@@ -1,0 +1,34 @@
+/* AUTO-GENERATED aus audius.tokens.json — @audiusintelligence/ui @theme (Clever-Apps). */
+@theme {
+  --font-heading: "Montserrat", system-ui, sans-serif;
+  --font-sans: "Nunito Sans", system-ui, sans-serif;
+  --color-navy: #163F62;
+  --color-steel: #5F95AE;
+  --color-sky: #7CC4E7;
+  --color-amber: #F59C00;
+  --color-crimson: #A02033;
+  --color-ice: #E5F2F9;
+  --color-apple-blue: #0071E3;
+  --color-card: #ECEFF1;
+  --color-text: #263238;
+  --color-text-secondary: #546E7A;
+  --color-text-muted: #90A4AE;
+  --color-apple-gray-50: #FAFAFA;
+  --color-apple-gray-100: #F5F5F7;
+  --color-apple-gray-200: #E8E8ED;
+  --color-apple-gray-300: #D2D2D7;
+  --color-apple-gray-400: #B0B0B5;
+  --color-apple-gray-500: #86868B;
+  --color-apple-gray-600: #6E6E73;
+  --color-apple-gray-700: #535358;
+  --color-apple-gray-800: #333336;
+  --color-apple-gray-900: #1D1D1F;
+  --color-success: #34C759;
+  --color-warning: #FF9500;
+  --color-error: #FF3B30;
+  --color-light: #F7F9FB;
+  --color-border: #DDE5ED;
+  --color-info: #0071E3;
+  --color-primary: #163F62;
+  --radius-pill: 30px;
+}

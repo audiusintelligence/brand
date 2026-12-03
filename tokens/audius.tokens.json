@@ -1,0 +1,63 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "audius Intelligence brand tokens — SINGLE SOURCE OF TRUTH (W3C DTCG) für ALLES: PDF (LaTeX/Typst/CSS) UND Web (Tailwind-v4 @theme + shadcn-Hex). Ändern = hier editieren + `python3 gen_tokens.py audius.tokens.json`. Web-Namen (apple-gray-*, audius-*) werden im Generator aus diesen Keys gemappt (WEB_ALIAS).",
+  "color": {
+    "navy":            { "$value": "#163F62", "$type": "color", "$description": "Primär — Headings, Struktur, Buttons, Tabellenkopf · web: audius-navy" },
+    "navy-dark":       { "$value": "#11314C", "$type": "color", "$description": "Tiefstes Blau — Hover, Cover-Gradient, Footer · web: audius-navy-dark" },
+    "navy-light":      { "$value": "#4B7F98", "$type": "color", "$description": "Hover-States · web: audius-navy-light" },
+    "steel":           { "$value": "#5F95AE", "$type": "color", "$description": "Sekundär-Akzent · web: audius-steel" },
+    "sky":             { "$value": "#7CC4E7", "$type": "color", "$description": "Akzent, Linien, Info · web: audius-sky" },
+    "amber":           { "$value": "#F59C00", "$type": "color", "$description": "CTA/Highlight — Zahlen, Tore · web: audius-amber" },
+    "crimson":         { "$value": "#A02033", "$type": "color", "$description": "Warnung, audius-Logo-Punkt · web: audius-crimson" },
+    "ice":             { "$value": "#E5F2F9", "$type": "color", "$description": "Getönte Fläche · web: audius-ice" },
+    "soft-sky":        { "$value": "#E8F3FA", "$type": "color", "$description": "sanfte Akzentfläche · web: audius-soft-sky" },
+    "soft-amber":      { "$value": "#FDEBCF", "$type": "color", "$description": "Highlight-Band · web: audius-soft-amber" },
+    "apple-blue":      { "$value": "#0071E3", "$type": "color", "$description": "Interaktiv, Focus-Ring, Links · web: apple-blue" },
+    "cloud":           { "$value": "#ECEFF1", "$type": "color", "$description": "Flächen, Karten-Alt · web: audius-light" },
+    "ink":             { "$value": "#263238", "$type": "color", "$description": "Fließtext · web: audius-text" },
+    "text-secondary":  { "$value": "#546E7A", "$type": "color", "$description": "Sekundärtext · web: audius-text-secondary" },
+    "muted":           { "$value": "#90A4AE", "$type": "color", "$description": "Captions, Fußzeile, Platzhalter · web: audius-text-muted" },
+    "gray-50":         { "$value": "#FAFAFA", "$type": "color", "$description": "Seiten-Hintergrund · web: apple-gray-50" },
+    "gray-100":        { "$value": "#F5F5F7", "$type": "color", "$description": "Karten-Alt, Hover · web: apple-gray-100" },
+    "gray-200":        { "$value": "#E8E8ED", "$type": "color", "$description": "Rahmen, Haarlinien (= PDF hair) · web: apple-gray-200" },
+    "gray-300":        { "$value": "#D2D2D7", "$type": "color", "$description": "Scrollbar, Disabled-Rahmen · web: apple-gray-300" },
+    "gray-400":        { "$value": "#B0B0B5", "$type": "color", "$description": "Platzhalter, Disabled-Icons · web: apple-gray-400" },
+    "gray-500":        { "$value": "#86868B", "$type": "color", "$description": "Sekundärtext, Meta · web: apple-gray-500" },
+    "gray-600":        { "$value": "#6E6E73", "$type": "color", "$description": "Beschreibungen, Nav-Labels · web: apple-gray-600" },
+    "gray-700":        { "$value": "#535358", "$type": "color", "$description": "Stärkeres Sekundär · web: apple-gray-700" },
+    "gray-800":        { "$value": "#333336", "$type": "color", "$description": "Primärtext, Headings · web: apple-gray-800" },
+    "gray-900":        { "$value": "#1D1D1F", "$type": "color", "$description": "Maximaler Kontrast · web: apple-gray-900" },
+    "hair":            { "$value": "#E8E8ED", "$type": "color", "$description": "PDF-Alias von gray-200 (Haarlinien/Rahmen im Print)" },
+    "success":         { "$value": "#34C759", "$type": "color", "$description": "Erfolg (Apple-Semantik, ökosystemweit)" },
+    "warning":         { "$value": "#FF9500", "$type": "color", "$description": "Hinweis (Apple-Semantik, näher an amber)" },
+    "error":           { "$value": "#FF3B30", "$type": "color", "$description": "Fehler (Apple-Semantik)" },
+    "light":           { "$value": "#F7F9FB", "$type": "color", "$description": "sehr helle Fläche / Seiten-BG (Clever-UI) · web: light" },
+    "border":          { "$value": "#DDE5ED", "$type": "color", "$description": "Rahmen soft, leicht blaustichig (Clever-UI) · web: border" },
+    "white":           { "$value": "#FFFFFF", "$type": "color" }
+  },
+  "font": {
+    "heading": { "$value": "Montserrat",  "$type": "fontFamily", "$description": "Headings, Buttons, Zahlen · web: --font-heading" },
+    "body":    { "$value": "Nunito Sans", "$type": "fontFamily", "$description": "Fließtext, UI · web: --font-sans" }
+  },
+  "fontSize": {
+    "h1":      { "$value": "24pt",   "$type": "dimension", "$description": "PDF" },
+    "lede":    { "$value": "15pt",   "$type": "dimension", "$description": "PDF" },
+    "stat":    { "$value": "19pt",   "$type": "dimension", "$description": "PDF" },
+    "body":    { "$value": "10.5pt", "$type": "dimension", "$description": "PDF" },
+    "small":   { "$value": "8pt",    "$type": "dimension", "$description": "PDF" },
+    "eyebrow": { "$value": "9pt",    "$type": "dimension", "$description": "PDF" }
+  },
+  "space": {
+    "xs": { "$value": "4pt",  "$type": "dimension" },
+    "sm": { "$value": "8pt",  "$type": "dimension" },
+    "md": { "$value": "12pt", "$type": "dimension" },
+    "lg": { "$value": "16pt", "$type": "dimension" }
+  },
+  "radius": {
+    "card": { "$value": "12pt", "$type": "dimension", "$description": "PDF-Karten" },
+    "pill": { "$value": "30px", "$type": "dimension", "$description": "Web-Signatur-Buttons · web: --radius-pill" }
+  },
+  "page": {
+    "margin": { "$value": "16mm", "$type": "dimension", "$description": "PDF" }
+  }
+}

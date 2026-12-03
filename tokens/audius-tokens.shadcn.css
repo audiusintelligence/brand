@@ -1,0 +1,23 @@
+/* AUTO-GENERATED aus audius.tokens.json — shadcn/ui :root (Light). Dark-Variante separat. */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 200 19% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 200 19% 18%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 200 19% 18%;
+  --primary: 208 63% 24%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 11% 96%;
+  --secondary-foreground: 208 63% 24%;
+  --muted: 240 11% 96%;
+  --muted-foreground: 199 18% 40%;
+  --accent: 201 62% 94%;
+  --accent-foreground: 208 63% 24%;
+  --destructive: 3 100% 59%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 12% 92%;
+  --input: 240 12% 92%;
+  --ring: 208 63% 24%;
+  --radius: 0.5rem;
+}

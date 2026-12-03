@@ -1,0 +1,42 @@
+%% ===================================================================
+%%  audius SE — PDF-Brand-Overlay (portabel, relative Pfade)
+%%  Nach der neutralen Präambel einbinden:  \input{audius.tex}
+%%  Erwartet im selben Verzeichnis wie das Dokument:
+%%    audius-brand.tex   (Farben, generiert aus tokens/audius.tokens.json)
+%%    fonts/             (Nunito Sans + Montserrat, statische Instanzen, OFL)
+%%    audius_logo.png    (Wortmarke für den Kopf)
+%% ===================================================================
+
+%% ---- Farben: Single Source of Truth (DTCG) ------------------------
+\input{audius-brand.tex}
+
+%% ---- Schrift: Montserrat (Headings) + Nunito Sans (Body) ----------
+%% Statische Instanzen statt Variable Font: bei der variablen Version
+%% wäre \bfseries ein No-op (Default-Instanz ist ExtraLight).
+\setmainfont{NunitoSans-w400.ttf}[%
+  Path=fonts/,
+  BoldFont=NunitoSans-w700.ttf,
+  ItalicFont=NunitoSans-w400-Italic.ttf]
+\setsansfont{NunitoSans-w400.ttf}[%
+  Path=fonts/,
+  BoldFont=NunitoSans-w700.ttf,
+  ItalicFont=NunitoSans-w400-Italic.ttf]
+\setfontfamily\headingfont{Montserrat-Regular.ttf}[%
+  Ligatures=TeX,
+  Path=fonts/,
+  BoldFont=Montserrat-Bold.ttf]
+\renewcommand{\familydefault}{\sfdefault}
+
+%% Headings auf Montserrat (Regel 4 nutzt \headingfont).
+\titleformat{\section}
+  {\headingfont\fontsize{17}{20}\selectfont\bfseries\color{brandblue}}
+  {\thesection}{0pt}{\MakeUppercase}
+\titleformat{\subsection}
+  {\headingfont\fontsize{12.5}{15}\selectfont\bfseries\color{brandblue}}{\thesubsection}{0pt}{}
+
+%% Hinweis: audius-Signatur sind Pill-Buttons (rounded 30px) und amber CTAs —
+%% in Print über brandcta-Boxen abbilden.
+
+%% Wortmarke als Logo-Bild im Kopf (bündig mit der Textspalte).
+\newcommand{\headerbrand}{%
+  \includegraphics[height=5mm]{audius_logo.png}}
